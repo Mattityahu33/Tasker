@@ -1,0 +1,625 @@
+/*Goals card css*/
+
+/* Goal Card Component Styles */
+.goal-card {
+  padding: 1.5rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  background-color: white;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1);
+  transition: box-shadow 0.2s ease;
+}
+
+.goal-card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+/* Header Section */
+.goal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.goal-header-content {
+  flex: 1;
+}
+
+.goal-title-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.25rem;
+}
+
+.goal-title {
+  font-weight: 600;
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+}
+
+.domain-indicator {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 9999px;
+}
+
+.domain-indicator-health {
+  background-color: #10b981;
+}
+
+.domain-indicator-career {
+  background-color: #3b82f6;
+}
+
+.domain-indicator-financial {
+  background-color: #f59e0b;
+}
+
+.domain-indicator-education {
+  background-color: #8b5cf6;
+}
+
+.domain-indicator-personal {
+  background-color: #ec4899;
+}
+
+.goal-description {
+  font-size: 0.875rem;
+  color: #4b5563;
+}
+
+/* Progress Section */
+.progress-section {
+  margin-bottom: 1rem;
+}
+
+.progress-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.progress-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.progress-value {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.progress-bar-container {
+  height: 0.5rem;
+  background-color: #e5e7eb;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background-color: #3b82f6;
+  border-radius: 9999px;
+  transition: width 0.3s ease;
+}
+
+/* Milestones Section */
+.milestones-section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.milestones-header {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+.milestone-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.milestone-icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.milestone-icon-completed {
+  color: #10b981;
+}
+
+.milestone-icon-pending {
+  color: #d1d5db;
+}
+
+.milestone-text {
+  font-size: 0.875rem;
+}
+
+.milestone-text-completed {
+  color: #6b7280;
+  text-decoration: line-through;
+}
+
+.milestone-text-pending {
+  color: #374151;
+}
+
+/* Target Date */
+.target-date {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #e5e7eb;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.target-date-icon {
+  width: 0.75rem;
+  height: 0.75rem;
+}
+
+
+
+/* Timeline Block Styles */
+
+/* Timeline Block Component Styles */
+.timeline-block {
+  border-radius: 0.5rem;
+  border: 2px solid;
+  padding: 1rem;
+  transition: all 0.2s ease;
+  min-height: 80px; /* Base height for 1 hour */
+}
+
+.timeline-block-content {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Block Header */
+.block-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.block-title-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.block-icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.block-title {
+  font-weight: 500;
+}
+
+.available-badge {
+  font-size: 0.75rem;
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px;
+  background-color: rgba(255, 255, 255, 0.5);
+}
+
+/* Block Time */
+.block-time {
+  font-size: 0.875rem;
+  opacity: 0.8;
+}
+
+.block-duration {
+  font-size: 0.75rem;
+  opacity: 0.7;
+  margin-top: 0.25rem;
+}
+
+/* Block Type Variants */
+
+/* Shift Block */
+.timeline-block-shift {
+  background-color: #334155;
+  color: white;
+  border-color: #1e293b;
+}
+
+.timeline-block-shift .block-icon {
+  color: white;
+}
+
+/* Free Block - Available */
+.timeline-block-free-available {
+  background-color: #d1fae5;
+  color: #064e3b;
+  border-color: #86efac;
+  cursor: pointer;
+}
+
+.timeline-block-free-available:hover {
+  background-color: #a7f3d0;
+}
+
+.timeline-block-free-available .block-icon {
+  color: #064e3b;
+}
+
+.timeline-block-free-available .available-badge {
+  background-color: rgba(255, 255, 255, 0.5);
+  color: #064e3b;
+}
+
+/* Free Block - Unavailable */
+.timeline-block-free-unavailable {
+  background-color: #fef3c7;
+  color: #92400e;
+  border-color: #fcd34d;
+}
+
+.timeline-block-free-unavailable .block-icon {
+  color: #92400e;
+}
+
+/* Sleep Block */
+.timeline-block-sleep {
+  background-color: #e0e7ff;
+  color: #3730a3;
+  border-color: #a5b4fc;
+}
+
+.timeline-block-sleep .block-icon {
+  color: #3730a3;
+}
+
+/* Default Block */
+.timeline-block-default {
+  background-color: #f3f4f6;
+  color: #111827;
+  border-color: #e5e7eb;
+}
+
+.timeline-block-default .block-icon {
+  color: #111827;
+}
+
+/* Height calculation for different durations */
+/* Note: Height is calculated dynamically in JS based on block duration */
+/* Each hour = 80px */
+
+
+
+/* Task Card css*/
+
+
+
+.task-card {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #e5e7eb;
+  background-color: white;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.15s ease-in-out;
+}
+
+.task-card:hover {
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+.task-card.completed {
+  opacity: 0.6;
+}
+
+.task-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.task-checkbox {
+  margin-top: 0.25rem;
+}
+
+.task-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.task-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.task-title {
+  font-weight: 500;
+  margin: 0;
+}
+
+.task-title.completed {
+  text-decoration: line-through;
+}
+
+.domain-indicator {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 9999px;
+  flex-shrink: 0;
+}
+
+.task-description {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 0.75rem;
+}
+
+.task-metadata {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.metadata-item {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.metadata-icon {
+  width: 0.75rem;
+  height: 0.75rem;
+}
+
+.energy-icon {
+  width: 0.75rem;
+  height: 0.75rem;
+}
+
+.energy-icon.high-energy {
+  color: #ef4444;
+  fill: #ef4444;
+}
+
+.energy-icon.medium-energy {
+  color: #eab308;
+  fill: #eab308;
+}
+
+.energy-icon.low-energy {
+  color: #22c55e;
+}
+
+.energy-text {
+  text-transform: capitalize;
+}
+
+.priority-badge,
+.tag-badge {
+  font-size: 0.75rem;
+  border-width: 1px;
+}
+
+.high-priority {
+  background-color: #fee2e2;
+  color: #b91c1c;
+  border-color: #fecaca;
+}
+
+.medium-priority {
+  background-color: #fef3c7;
+  color: #92400e;
+  border-color: #fde68a;
+}
+
+.low-priority {
+  background-color: #f3f4f6;
+  color: #374151;
+  border-color: #e5e7eb;
+}
+
+.tag-badge {
+  background-color: #f3f4f6;
+  color: #374151;
+  border-color: #e5e7eb;
+}
+
+/* Domain color classes from getDomainColor utility */
+.domain-indicator.bg-blue-500 {
+  background-color: #3b82f6;
+}
+
+.domain-indicator.bg-green-500 {
+  background-color: #10b981;
+}
+
+.domain-indicator.bg-purple-500 {
+  background-color: #8b5cf6;
+}
+
+.domain-indicator.bg-yellow-500 {
+  background-color: #eab308;
+}
+
+.domain-indicator.bg-red-500 {
+  background-color: #ef4444;
+}
+
+.domain-indicator.bg-indigo-500 {
+  background-color: #6366f1;
+}
+
+
+/* Recommendations Card */
+
+/* RecommendationCard.css */
+.recommendation-card {
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid #e2e8f0;
+  background: linear-gradient(to bottom right, #eff6ff, #eef2ff);
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.recommendation-content {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.icon-container {
+  padding: 0.5rem;
+  border-radius: 0.5rem;
+  background-color: #dbeafe;
+  flex-shrink: 0;
+}
+
+.lightbulb-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #2563eb;
+}
+
+.recommendation-details {
+  flex: 1;
+  min-width: 0;
+}
+
+.recommendation-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.task-title {
+  font-weight: 500;
+  color: #111827;
+}
+
+.domain-badge {
+  padding: 0.25rem 0.5rem;
+  border-radius: 0.25rem;
+  font-size: 0.75rem;
+  border: 1px solid;
+  flex-shrink: 0;
+}
+
+.reason-text {
+  font-size: 0.875rem;
+  color: #374151;
+  margin-bottom: 0.75rem;
+}
+
+.metadata-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.metadata-item {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+  font-size: 0.75rem;
+  color: #4b5563;
+}
+
+.metadata-icon {
+  width: 0.75rem;
+  height: 0.75rem;
+}
+
+.action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.accept-button {
+  background-color: #2563eb;
+  color: white;
+  font-size: 0.875rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  border: none;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  transition: background-color 0.2s;
+}
+
+.accept-button:hover {
+  background-color: #1d4ed8;
+}
+
+.dismiss-button {
+  background-color: transparent;
+  border: 1px solid #e5e7eb;
+  color: #374151;
+  font-size: 0.875rem;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  display: inline-flex;
+  align-items: center;
+  transition: background-color 0.2s;
+}
+
+.dismiss-button:hover {
+  background-color: #f9fafb;
+}
+
+.button-icon {
+  width: 1rem;
+  height: 1rem;
+  margin-right: 0.25rem;
+}
+
+/* Domain badge color variants - these should be applied dynamically via inline styles or additional classes */
+.domain-badge-work {
+  background-color: #fef3c7;
+  border-color: #fde68a;
+  color: #92400e;
+}
+
+.domain-badge-personal {
+  background-color: #dcfce7;
+  border-color: #bbf7d0;
+  color: #166534;
+}
+
+.domain-badge-health {
+  background-color: #fee2e2;
+  border-color: #fecaca;
+  color: #991b1b;
+}
+
+.domain-badge-learning {
+  background-color: #dbeafe;
+  border-color: #bfdbfe;
+  color: #1e40af;
+}

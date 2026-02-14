@@ -1,0 +1,241 @@
+/* Settings Container */
+.settings-container {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Header Styles */
+.settings-header {
+  margin-bottom: 0.5rem;
+}
+
+.settings-title {
+  font-size: 1.875rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #1a1a1a;
+}
+
+.settings-subtitle {
+  color: #4b5563;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+/* Card Header */
+.settings-card-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.settings-card-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #4b5563;
+}
+
+/* Card Content */
+.settings-card-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1.5rem;
+}
+
+/* Grid Layout */
+.settings-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@media (min-width: 768px) {
+  .settings-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Input Groups */
+.settings-input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+/* Domain Items */
+.settings-domain-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid;
+  transition: all 0.2s ease;
+}
+
+.settings-domain-info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.settings-domain-indicator {
+  width: 0.75rem;
+  height: 0.75rem;
+  border-radius: 9999px;
+}
+
+.settings-domain-name {
+  font-weight: 500;
+  font-size: 0.875rem;
+}
+
+/* Domain Color Variants */
+.settings-domain-purple {
+  background-color: #faf5ff;
+  border-color: #e9d5ff;
+}
+
+.settings-domain-blue {
+  background-color: #eff6ff;
+  border-color: #bfdbfe;
+}
+
+.settings-domain-green {
+  background-color: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.settings-domain-orange {
+  background-color: #fff7ed;
+  border-color: #fed7aa;
+}
+
+.settings-domain-indicator-purple {
+  background-color: #a855f7;
+}
+
+.settings-domain-indicator-blue {
+  background-color: #3b82f6;
+}
+
+.settings-domain-indicator-green {
+  background-color: #22c55e;
+}
+
+.settings-domain-indicator-orange {
+  background-color: #f97316;
+}
+
+/* Switch Items */
+.settings-switch-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  width: 100%;
+}
+
+.settings-switch-label {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.settings-switch-description {
+  font-size: 0.875rem;
+  color: #4b5563;
+  margin: 0;
+}
+
+/* Select Groups */
+.settings-select-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+/* Separator */
+.settings-separator {
+  margin: 0.75rem 0;
+  background-color: #e5e7eb;
+}
+
+/* Button Styles - Override if needed */
+.settings-card-content button:not(:first-child) {
+  margin-top: 0.5rem;
+}
+
+/* Form Elements */
+.settings-input-group input,
+.settings-select-group select {
+  width: 100%;
+}
+
+/* Focus States */
+.settings-domain-item:focus-within {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* Hover Effects */
+.settings-domain-item:hover {
+  filter: brightness(0.98);
+}
+
+/* Animation */
+.settings-switch-item {
+  transition: background-color 0.2s ease;
+}
+
+.settings-switch-item:hover {
+  background-color: #f9fafb;
+  border-radius: 0.375rem;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 640px) {
+  .settings-container {
+    padding: 1rem;
+  }
+
+  .settings-title {
+    font-size: 1.5rem;
+  }
+
+  .settings-switch-item {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.75rem;
+  }
+
+  .settings-switch-item .switch {
+    align-self: flex-end;
+  }
+}
+
+/* Dark Mode Support - if needed */
+@media (prefers-color-scheme: dark) {
+  .settings-title {
+    color: #f3f4f6;
+  }
+
+  .settings-subtitle {
+    color: #9ca3af;
+  }
+
+  .settings-switch-item:hover {
+    background-color: #1f2937;
+  }
+
+  .settings-separator {
+    background-color: #374151;
+  }
+}
